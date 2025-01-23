@@ -1,3 +1,5 @@
-Welcome to the HUB wiki!
+Welcome to the HUB wiki! You will find more details here, including installation instructions, code samples and other documentation.
 
-* [[Installation instructions for Jetson|How to install on Jetson]]
+
+## Installation
+* [[On Jetson|How to install on Jetson]]
