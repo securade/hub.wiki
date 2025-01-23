@@ -1,1 +1,1 @@
-Welcome to the hub wiki!
+Welcome to the HUB wiki!
